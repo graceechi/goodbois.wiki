@@ -29,7 +29,8 @@ Goodbois, a Goodreads clone, is a website for users to locate dog parks in their
 
 ## 6. Search Function
 * All users can search for parks.
-* 
+* All users can sort their park list by location, size or alphabetically.
+
 
 ## 7. Production README
 * Brief explanation of what the app is and does.
