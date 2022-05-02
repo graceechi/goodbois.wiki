@@ -11,9 +11,13 @@ Goodbois, a Goodreads clone, is a website for users to locate dog parks in their
 ## 2. Hosting on Heroku
 
 ## 3. Dog Parks
+* Logged in users can add dog parks to the database.
+* Logged in users can edit info about dog parks they have added.
+* All users can view dog parks currently in the database.
 
-## 4. List of Parks to Visit
+## 4. Users List of Parks 
+* Logged in users can 
 
 ## 5. Reviews
 
-## 6. 
+## 6. Park Status 
