@@ -29,7 +29,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * DELETE /api/parklists - Delete all parklist
 
 
-## # Reviews:
+## Reviews:
 * POST /api/parks/park_id/review - Create a Review
 * PATCH /api/parks/park_id/review - Edit a review
 * DELETE /api/parks/park_id/review - Delete a review
