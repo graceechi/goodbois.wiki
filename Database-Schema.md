@@ -11,6 +11,29 @@
 | email | string | not null
 | password | string | not null
 
+## `parks list`
+
+| column name | data type | details |
+| ------- | --- | --- |
+| id | int | not null, primary key |
+| user_id | int 
+| parks_id | int
+| visited | boolean
+
 ## `parks`
 
+| column name | data type | details |
+| ------- | --- | --- |
+| id | int | not null, primary key |
+
+
 ## `reviews`
+
+| column name | data type | details |
+| ------- | --- | --- |
+| id | int | not null, primary key |
+| title | string | not null, primary key |
+| body | text | not null, primary key |
+| rating | int | not null, primary key |
+| user_id | int 
+| parks_id | int
