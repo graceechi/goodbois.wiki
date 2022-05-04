@@ -47,7 +47,7 @@ Acceptance Criteria
 Acceptance Criteria
 * There should be a button associated with each dog park that will add that dog parks information to my list
 * If a user that is not logged in the button to save a park should not appear 
-
+* If I have already saved a park to my list the button should show as name 'Saved' and not allow me to add again
 ### Read
 ### Update
 ### Delete
