@@ -7,6 +7,9 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | int | not null, primary key |
+| full name | varchar |
+| email | varchar |
+| password | varchar |
 
 ## `parks`
 
