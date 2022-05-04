@@ -34,6 +34,7 @@ Acceptance Criteria
 Acceptance Criteria
 * There should be a button that will take me to a form for editing a dog park entry
 * The form should have the same fields available as creating a new dog park entry
+* The form should have an additional field to mark the dog park as closed
 * There should be a button on the form to cancel without making changes that will redirect to the dog parks page
 * If the form is submitted with invalid data, the form should re-render with error messages
 *If the form is submitted correctly I should be redirected to the dog parks page
@@ -42,6 +43,11 @@ Acceptance Criteria
 # Add a dog park to user's dog park list
 
 ### Create
+* As a logged in user I can save a dog park to my list so that I have easy access to dog parks I may want to visit 
+Acceptance Criteria
+* There should be a button associated with each dog park that will add that dog parks information to my list
+* If a user that is not logged in the button to save a park should not appear 
+
 ### Read
 ### Update
 ### Delete
