@@ -28,7 +28,6 @@
 * The form should clearly indicate what information is necessary
 * If the form is submitted with invalid data, the form should re-render with error messages
 * If the form is submitted correctly I should be redirected to the dog parks page
-### Read
 ### Update
 * As a logged in user I can edit a dog park I have added to the database so that current information about the park is up to date
 #### Acceptance Criteria
@@ -37,8 +36,7 @@
 * The form should have an additional field to mark the dog park as closed
 * There should be a button on the form to cancel without making changes that will redirect to the dog parks page
 * If the form is submitted with invalid data, the form should re-render with error messages
-*If the form is submitted correctly I should be redirected to the dog parks page
-### Delete
+* If the form is submitted correctly I should be redirected to the dog parks page
 
 # Add a dog park to user's dog park list
 
@@ -55,6 +53,9 @@
 * The list of parks should be easy to read and tell apart from one another
 * Each park should contain a link to that parks' single resource page
 ### Update
+* As a logged in user I can mark parks on my list as 'Visited' so that when seeing my dog park list I am able to easily see which parks I've visited
+#### Acceptance Criteria
+* There should be a drop down that I can click on to change the status of a park from 'Want to Visit' to 'Visited'
 ### Delete
 
 # Post a dog park review
