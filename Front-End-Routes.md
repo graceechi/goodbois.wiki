@@ -12,9 +12,9 @@
   - splash
 * /login
   - session form
-*  /signup
+* /signup
   - session form
-*  /logout
+* /logout
   - splash
 * /parks
   - park index
