@@ -1,2 +1,2 @@
-# Users:
-**POST /api/users - Sign Up** 
+## # Users:
+* **POST /api/users - Sign Up** 
