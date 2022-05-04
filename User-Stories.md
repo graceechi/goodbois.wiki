@@ -49,6 +49,11 @@
 * If a user that is not logged in the button to save a park should not appear 
 * If I have already saved a park to my list the button should show as name 'Saved' and not allow me to add again
 ### Read
+* As a logged in user I can navigate to my dog park list so that I can view my saved dog parks and choose which one I want to visit
+#### Acceptance Criteria
+* There should be a button on the nav bar once I log in that will take me to the page containing my dog park list
+* The list of parks should be easy to read and tell apart from one another
+* Each park should contain a link to that parks' single resource page
 ### Update
 ### Delete
 
