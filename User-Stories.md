@@ -5,7 +5,14 @@
 ## Update
 ## Delete
 
-# Post a dog park
+# Post a new dog park
+
+## Create
+## Read
+## Update
+## Delete
+
+# Add a dog park to user's dog park list
 
 ## Create
 ## Read
