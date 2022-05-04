@@ -6,10 +6,11 @@
 
 | column name | data type | details |
 | ------- | --- | --- |
-| id | int | not null, primary key |
-| full name | string | not null
-| email | string | not null, unique
-| password | string | not null
+| id | integer | not null, primary key |
+| full name | string | not null |
+| email | string | not null, unique |
+| password | string | not null |
+| created_at | date | not null |
 
 * index on `email, unique: true`
 
@@ -17,10 +18,10 @@
 
 | column name | data type | details |
 | ------- | --- | --- |
-| id | int | not null, primary key |
-| user_id | int | not null, foreign key |
-| parks_id | int | not null, foreign key |
-| visited | boolean | not null
+| id | integer | not null, primary key |
+| user_id | integer | not null, foreign key |
+| parks_id | integer | not null, foreign key |
+| visited | boolean | not null |
 
 * `user_id` references `Users` table
 * `parks_id` references `Parks` table
@@ -29,7 +30,7 @@
 
 | column name | data type | details |
 | ------- | --- | --- |
-| id | int | not null, primary key |
+| id | integer | not null, primary key |
 | name | string | not null |
 | city | string | not null |
 | state | string | not null |
@@ -47,12 +48,12 @@
 
 | column name | data type | details |
 | ------- | --- | --- |
-| id | int | not null, primary key |
+| id | integer | not null, primary key |
 | title | string | not null |
 | body | text | not null |
-| rating | int | not null |
-| user_id | int | not null, foreign key |
-| parks_id | int | not null, foreign key |
+| rating | integer | not null |
+| user_id | integer | not null, foreign key |
+| parks_id | integer | not null, foreign key |
 
 * `user_id` references `Users` table
 * `parks_id` references `Parks` table
