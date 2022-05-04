@@ -30,6 +30,13 @@ Acceptance Criteria
 * If the form is submitted correctly I should be redirected to the dog parks page
 ### Read
 ### Update
+* As a logged in user I can edit a dog park I have added to the database so that current information about the park is up to date
+Acceptance Criteria
+* There should be a button that will take me to a form for editing a dog park entry
+* The form should have the same fields available as creating a new dog park entry
+* There should be a button on the form to cancel without making changes that will redirect to the dog parks page
+* If the form is submitted with invalid data, the form should re-render with error messages
+*If the form is submitted correctly I should be redirected to the dog parks page
 ### Delete
 
 # Add a dog park to user's dog park list
