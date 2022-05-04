@@ -19,7 +19,7 @@
 ## Update
 ## Delete
 
-# List a new dog park
+# Create a new dog park
 
 ## Create
 ## Read
