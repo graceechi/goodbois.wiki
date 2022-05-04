@@ -2,7 +2,7 @@
 ![Goodbois Database](https://user-images.githubusercontent.com/99137811/166343962-4e6644b4-bd28-476f-9022-cebb857c348a.png)
 
 
-##  `users`
+##  `Users`
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -11,7 +11,9 @@
 | email | string | not null, unique
 | password | string | not null
 
-## `parks list`
+* index on `email, unique: true`
+
+## `Parks List`
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -20,7 +22,10 @@
 | parks_id | int | not null, foreign key |
 | visited | boolean | not null
 
-## `parks`
+* `user_id` references `Users` table
+* `parks_id` references `Parks` table
+
+## `Parks`
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -38,7 +43,7 @@
 | agility_equipment | boolean | not null |
 | shaded | boolean | not null |
 
-## `reviews`
+## `Reviews`
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -48,3 +53,6 @@
 | rating | int | not null |
 | user_id | int | not null, foreign key |
 | parks_id | int | not null, foreign key |
+
+* `user_id` references `Users` table
+* `parks_id` references `Parks` table
