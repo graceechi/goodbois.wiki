@@ -35,14 +35,14 @@
 | city | string | not null |
 | state | string | not null |
 | description | text | not null |
-| small_dog_area | boolean | not null |
-| doggie_water_fountain | boolean | not null |
-| fully_fenced | boolean | not null |
-| park_size | boolean | not null |
-| parking_lot | boolean | not null |
-| waste_disposal | boolean | not null |
-| agility_equipment | boolean | not null |
-| shaded | boolean | not null |
+| small_dog_area | boolean |
+| doggie_water_fountain | boolean | 
+| fully_fenced | boolean | 
+| park_size | boolean | 
+| parking_lot | boolean | 
+| waste_disposal | boolean |
+| agility_equipment | boolean |
+| shaded | boolean |
 
 ## `Reviews`
 
