@@ -1,4 +1,18 @@
-# Account creation
+# New account creation
+
+## Create
+## Read
+## Update
+## Delete
+
+# Account login
+
+## Create
+## Read
+## Update
+## Delete
+
+# Demo login
 
 ## Create
 ## Read
