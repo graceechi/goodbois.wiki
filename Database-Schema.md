@@ -25,15 +25,26 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | int | not null, primary key |
-
+| name | string | not null |
+| city | string | not null |
+| state | string | not null |
+| description | text | not null |
+| small_dog_area | boolean
+| doggie_water_fountain | boolean
+| fully_fenced | boolean
+| park_size | boolean
+| parking_lot | boolean
+| waste_disposal | boolean
+| agility_equipment | boolean
+| shaded | boolean
 
 ## `reviews`
 
 | column name | data type | details |
 | ------- | --- | --- |
 | id | int | not null, primary key |
-| title | string | not null, primary key |
-| body | text | not null, primary key |
-| rating | int | not null, primary key |
+| title | string | not null |
+| body | text | not null |
+| rating | int | not null |
 | user_id | int 
 | parks_id | int
