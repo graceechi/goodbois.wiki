@@ -3,6 +3,4 @@
 
 # Users
 
-***
-
 table
