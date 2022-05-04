@@ -31,7 +31,7 @@
 ### Read
 ### Update
 * As a logged in user I can edit a dog park I have added to the database so that current information about the park is up to date
-####Acceptance Criteria
+#### Acceptance Criteria
 * There should be a button that will take me to a form for editing a dog park entry
 * The form should have the same fields available as creating a new dog park entry
 * The form should have an additional field to mark the dog park as closed
@@ -44,7 +44,7 @@
 
 ### Create
 * As a logged in user I can save a dog park to my list so that I have easy access to dog parks I may want to visit 
-####Acceptance Criteria
+#### Acceptance Criteria
 * There should be a button associated with each dog park that will add that dog parks information to my list
 * If a user that is not logged in the button to save a park should not appear 
 * If I have already saved a park to my list the button should show as name 'Saved' and not allow me to add again
