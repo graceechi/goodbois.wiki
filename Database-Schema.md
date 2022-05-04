@@ -8,7 +8,7 @@
 | ------- | --- | --- |
 | id | int | not null, primary key |
 | full name | string | not null
-| email | string | not null
+| email | string | not null, unique
 | password | string | not null
 
 ## `parks list`
@@ -16,9 +16,9 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | int | not null, primary key |
-| user_id | int 
-| parks_id | int
-| visited | boolean
+| user_id | int | not null, foreign key |
+| parks_id | int | not null, foreign key |
+| visited | boolean | not null
 
 ## `parks`
 
@@ -29,14 +29,14 @@
 | city | string | not null |
 | state | string | not null |
 | description | text | not null |
-| small_dog_area | boolean
-| doggie_water_fountain | boolean
-| fully_fenced | boolean
-| park_size | boolean
-| parking_lot | boolean
-| waste_disposal | boolean
-| agility_equipment | boolean
-| shaded | boolean
+| small_dog_area | boolean | not null |
+| doggie_water_fountain | boolean | not null |
+| fully_fenced | boolean | not null |
+| park_size | boolean | not null |
+| parking_lot | boolean | not null |
+| waste_disposal | boolean | not null |
+| agility_equipment | boolean | not null |
+| shaded | boolean | not null |
 
 ## `reviews`
 
@@ -46,5 +46,5 @@
 | title | string | not null |
 | body | text | not null |
 | rating | int | not null |
-| user_id | int 
-| parks_id | int
+| user_id | int | not null, foreign key |
+| parks_id | int | not null, foreign key |
