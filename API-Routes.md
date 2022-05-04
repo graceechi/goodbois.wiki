@@ -17,7 +17,7 @@
 * DELETE /api/parks/park_id - Delete a Particular Park
 
 
-## # ParkList:
+## # ParkLists:
 * GET /api/parklists - Parklist Index
 * GET /api/parklists/parklist_id - Single Parklist
 * POST /api/parklists - Create Parklist
