@@ -39,8 +39,8 @@ When a user is not logged in, this page displays the splash page with navigation
   - user index
 * `GET /users/:id`
   - show a particular user
-## `/parks_list`
-* `GET /parks_list/:id`
+## `/parkslist`
+* `GET /parkslist/:id`
   - parks list index
 * `GET /user/:id/parklists/:id`
   - show a parks list
