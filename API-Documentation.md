@@ -14,22 +14,22 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Parks
 * `GET /api/parks` - Park Index (all Parks)
-* `GET /api/parks/park_id` - Single Park
+* `GET /api/parks/:id` - Single Park
 * `POST /api/parks` - Create a New Park
-* `PATCH /api/parks/park_id` - Edit a Particular Park
-* `DELETE /api/parks/park_id` - Delete a Particular Park
+* `PATCH /api/parks/:id` - Edit a Particular Park
+* `DELETE /api/parks/:id` - Delete a Particular Park
 
 
 ## ParkLists
 * `GET /api/parklists` - Parklist Index
-* `GET /api/parklists/parklist_id` - Single Parklist
+* `GET /api/parklists/:id` - Single Parklist
 * `POST /api/parklists` - Create Parklist
-* `PATCH /api/parklists/parklist_id` - Edit Parklist
-* `DELETE /api/parklists/parklist_id` - Delete a particular Parklist
+* `PATCH /api/parklists/:id` - Edit Parklist
+* `DELETE /api/parklists/:id` - Delete a particular Parklist
 * `DELETE /api/parklists` - Delete all Parklist
 
 
 ## Reviews
-* `POST /api/parks/park_id/review` - Create a Review
-* `PATCH /api/parks/park_id/review` - Edit a review
-* `DELETE /api/parks/park_id/review` - Delete a review
+* `POST /api/parks/park_id/reviews` - Create a Review
+* `PATCH /api/parks/park_id/reviews/:id` - Edit a review
+* `DELETE /api/parks/park_id/reviews/:id` - Delete a review
