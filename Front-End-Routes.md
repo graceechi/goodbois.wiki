@@ -39,12 +39,18 @@ When a user is not logged in, this page displays the splash page with navigation
   - user index
 * `GET /users/:id`
   - profile component
-## `/reviews`
-* `GET /parks/:id`
+## `/parks_list`
+* `GET /parks_list/:id`
   - parklists index
-* `GET /parks/:id/review`
-  - show a review
 * `GET /user/:id/parklists/parklist_id`
   - show a parklist
-  
+## `/review`
+* `GET /parks/:id/review`
+  - show a review
+* `POST /parks/:id/review`
+  - create a review
+* `POST /parks/:id/review/:id/edit`
+  - edit a review
+* `POST /parks/:id/review/:id/delete`
+  - delete a review 
 
