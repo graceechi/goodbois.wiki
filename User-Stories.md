@@ -64,15 +64,30 @@
 ### Update
 * As a logged in user I can mark parks on my list as 'Visited' so that when seeing my dog park list I am able to easily see which parks I've visited
 #### Acceptance Criteria
-* There should be a drop down that I can click on to change the status of a park from 'Want to Visit' to 'Visited'
+* There should be a drop down that I can click on to change the status of a park
+* The default value for the drop down should be 'Want to Visit'
+* I should be able to change the status of the park to 'Visited'
 ### Delete
-
+* As a logged in user I can delete parks from my dog park list so that they do not populate on my list if I no longer want them saved
+#### Acceptance Criteria
+* There should be a delete button clearly associated with each park on my list
+* If I click on the delete button I should receive a message asking if I am sure I want to delete this park
+* If I confirm deletion my park should be removed from my list
+ 
 # Post a dog park review
 
 ### Create
+* As a logged in user I can leave a review of a dog park on the site so that others have my thoughts of the park available to them
+#### Acceptance Criteria
+* There should be a 'Leave a Review' button available to me only as a logged in user
 ### Read
 ### Update
 ### Delete
+* As a logged in user I can delete my review of a park so that it is no longer available to anyone if I have changed my mind
+#### Acceptance Criteria
+* There should be a delete button associated with only reviews I have written
+* If I click on the delete button I should receive a message asking if I am sure I want to delete my review
+* If I confirm deletion my review should be removed from the parks page without reupload of the page
 
 # Search for a dog park
 
