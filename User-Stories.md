@@ -1,6 +1,10 @@
 # New account creation
 
 ### Create
+*As a potential user, I can complete the sign up form so that I can have an account with Goodbois
+#### Acceptance Criteria
+* If valid data has been entered in the form, the account is created and the new user is redirected to their account page
+* If invalid data has been entered, the form re-renders with the entered data and displays the appropriate error messages
 ### Read
 ### Update
 ### Delete
