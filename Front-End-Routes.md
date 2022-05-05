@@ -42,7 +42,7 @@ When a user is not logged in, this page displays the splash page with navigation
 ## `/parks_list`
 * `GET /parks_list/:id`
   - parks list index
-* `GET /user/:id/parklists/parklist_id`
+* `GET /user/:id/parklists/:id`
   - show a parks list
 ## `/reviews`
 * `GET /parks/:id/reviews`
