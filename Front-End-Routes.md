@@ -6,28 +6,37 @@
     - Footer
 
 
-### Main Content Routes
+### Main Content (User-Facing) Routes
 
-* /
-  - splash
-* /login
-  - session form
-* /signup
-  - session form
-* /logout
-  - splash
-* /parks
+* `GET /`
+  - splash page
+* `GET /login`
+  - routes to login form
+* `POST /login`
+  - routes from login form
+* `GET /signup`
+  - routes to sign up form
+* `POST /signup`
+  - routes from sign up form
+* `POST /logout`
+  - splash page
+* `GET /parks`
   - park index
-* /parks/park_id
+* `GET /parks/:id`
   - show a park
-* /users
+* `POST /parks/:id/edit`
+  - edit a park
+* `POST /parks/:id/delete`
+  - delete a park
+* `GET /users`
   - user index
-* /users/user_id
+* `GET /users/:id`
   - profile component
+* `GET /parks/:id`
   - parklists index
-* /parks/park_id/review
+* `GET /parks/:id/review`
   - show a review
-* /user/user_id/parklists/parklist_id
+* `GET /user/:id/parklists/parklist_id`
   - show a parklist
   
 
