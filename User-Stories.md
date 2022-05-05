@@ -13,8 +13,6 @@
 * The sign up page should render the sign up form
 * The new account sign up form should have inputs for name, email, password, confirm password, and a create account button
 * The sign up page should have a link to the sign in page if the potential user already has an account
-### Update
-### Delete
 
 # Account login
 
