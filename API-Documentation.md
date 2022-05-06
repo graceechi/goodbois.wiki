@@ -8,11 +8,9 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Parks List
 * A logged in user may create a parks list without causing a refresh/redirect.
-  * `POST /parklists`
+  * `POST /parksList`
 * A logged in user may edit a parks list without causing a refresh/redirect.
-  * `PATCH /parklists/:id`
-* A logged in user may delete a parks list without causing a refresh/redirect.
-  * `DELETE /parklists/:id`
+  * `PATCH /parksList/:id`
 
 
 ## Reviews
