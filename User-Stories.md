@@ -93,6 +93,11 @@
 * There should be a 'Leave a Review' button available to me only as a logged in user
 ### Read
 ### Update
+* As a logged in user I can edit my review of a park so that it can more accurately relay my current thoughts on a park
+#### Acceptance Criteria
+* There should be an edit button associated with only reviews I have written
+* If I click on the edit button I should be taken to a form in which to edit my review
+* When I save my edit the new review the parks page will show as edited without reupload of the page
 ### Delete
 * As a logged in user I can delete my review of a park so that it is no longer available to anyone if I have changed my mind
 #### Acceptance Criteria
