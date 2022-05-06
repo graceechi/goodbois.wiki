@@ -3,7 +3,6 @@
    App
     - Navigation Bar
     - Body (Main Content)
-    - Footer
 
 ## Main Content (User-Facing) Routes
 
