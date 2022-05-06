@@ -38,6 +38,8 @@ A navbar is displayed across all pages of the app, and contains links to:
 ## `/parks`
 This page displays all parks on the website.
 * `GET /parks`
+* `GET /parks/new`
+  - routes to form page (create new park)
 
 ## `/parks/:id`
 This page displays a park's page that will include the description and reviews by the logged in user/creator. Each park's page will have an edit button if it belongs to the currently logged in user. Only logged in users can create reviews and add dog parks to their parks list.
