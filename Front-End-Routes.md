@@ -1,8 +1,10 @@
 ### Content Component Structure
 * Root
    App
+    - Splash Page
     - Navigation Bar
     - Body (Main Content)
+    - Footer of Splash Page
 
 ## Main Content (User-Facing) Routes
 
