@@ -35,9 +35,11 @@ A navbar is displayed across all pages of the app, and contains links to:
 
 
 ## `/parks`
-This page displays a park's page that will include the description and reviews by the logged in user/creator. Each park's page will have an edit button if it belongs to the currently logged in user. Only logged in users can create reviews and add dog parks to their parks list.
+This page displays all parks on the website.
 * `GET /parks`
-  - this page displays all parks on the website
+
+## `/parks/:id`
+This page displays a park's page that will include the description and reviews by the logged in user/creator. Each park's page will have an edit button if it belongs to the currently logged in user. Only logged in users can create reviews and add dog parks to their parks list.
 * `GET /parks/:id`
   - show a park and its description/reviews
 * `PUT /parks/:id`
@@ -53,7 +55,7 @@ This page displays a park's page that will include the description and reviews b
 * `POST /parksList/:parks_id`
   - button to add dog park to user's parks list
 
-## `/parks`
+## `/parks/new`
 This page displays a form for creating a new park.
 
 Routes to page:
