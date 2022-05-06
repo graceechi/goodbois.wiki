@@ -63,7 +63,7 @@
 ### Create
 * As a logged in user I can save a dog park to my list so that I have easy access to dog parks I may want to visit 
 #### Acceptance Criteria
-* There should be a button associated with each dog park that will add that dog parks information to my list
+* There should be a button associated with each dog park that will add that dog parks information to my list without refreshing the page
 * If a user that is not logged in the button to save a park should not appear 
 * If I have already saved a park to my list the button should show as name 'Saved' and not allow me to add again
 ### Read
@@ -83,7 +83,7 @@
 #### Acceptance Criteria
 * There should be a delete button clearly associated with each park on my list
 * If I click on the delete button I should receive a message asking if I am sure I want to delete this park
-* If I confirm deletion my park should be removed from my list
+* If I confirm deletion my park should be removed from my list without refreshing the page
  
 # Post a dog park review
 
@@ -92,12 +92,15 @@
 #### Acceptance Criteria
 * There should be a 'Leave a Review' button available to me only as a logged in user
 ### Read
+* As a user I can read reviews left by logged in users of parks to gather more information about parks I might want to visit
+#### Acceptance Criteria
+* When I click on a park to go to its page its associated reviews will load along with it
 ### Update
 * As a logged in user I can edit my review of a park so that it can more accurately relay my current thoughts on a park
 #### Acceptance Criteria
 * There should be an edit button associated with only reviews I have written
 * If I click on the edit button I should be taken to a form in which to edit my review
-* When I save my edit the new review the parks page will show as edited without redirect of the page
+* When I save my edit the new review the parks page will show my new review of the park upon refresh
 ### Delete
 * As a logged in user I can delete my review of a park so that it is no longer available to anyone if I have changed my mind
 #### Acceptance Criteria
