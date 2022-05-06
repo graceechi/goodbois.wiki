@@ -97,13 +97,13 @@
 #### Acceptance Criteria
 * There should be an edit button associated with only reviews I have written
 * If I click on the edit button I should be taken to a form in which to edit my review
-* When I save my edit the new review the parks page will show as edited without reupload of the page
+* When I save my edit the new review the parks page will show as edited without redirect of the page
 ### Delete
 * As a logged in user I can delete my review of a park so that it is no longer available to anyone if I have changed my mind
 #### Acceptance Criteria
 * There should be a delete button associated with only reviews I have written
 * If I click on the delete button I should receive a message asking if I am sure I want to delete my review
-* If I confirm deletion my review should be removed from the parks page without reupload of the page
+* If I confirm deletion my review should be removed from the parks page without redirect of the page
 
 # Search for a dog park
 
