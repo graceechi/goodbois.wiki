@@ -24,8 +24,12 @@
 - [] If invalid data has been entered, the form re-renders with the entered data and displays the appropriate error messages
 ### Read
 * As a user, I want to navigate to the log in page so that I can log in to my account
-### Update
-### Delete
+#### Acceptance Criteria
+- [] The home page should have a log in button that redirects the user to the login form page
+- [] The log in page should have a title of 'Log in'
+- [] The log in page should render the log in form
+- [] The log in form should have inputs for email, password, and a Log in button
+- [] The log in page should have a link to the sign up page if the user does not have an account
 
 # Demo login
 
