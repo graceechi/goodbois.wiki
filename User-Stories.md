@@ -33,11 +33,13 @@
 - [ ] The log in page should have a link to the sign up page if the user does not have an account
 
 # Demo login
-
+* As a potential user, I want to demo the site so I can see if I would like an account with Goodbois
 ### Create
+#### Acceptance Criteria
+- [ ] When the potential user clicks on the Demo User button, they are logged in with default credentials and a session is created
 ### Read
-### Update
-### Delete
+#### Acceptance Criteria
+- [ ] The home page should have a Demo User button
 
 # Create a new dog park
 
