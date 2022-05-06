@@ -1,22 +1,13 @@
 ## API Routes
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-## Parks
-
-* A logged in user may edit a particular park without causing a refresh/redirect.
-  * `PATCH /parks/:id`
-
 ## Parks List
-* A logged in user may create a parks list without causing a refresh/redirect.
-  * `POST /parksList`
-* A logged in user may edit a parks list without causing a refresh/redirect.
-  * `PATCH /parksList/:id`
+* A logged in user may add a park to their parks list without causing a refresh/redirect.
+  * `POST /parksList/:parks_id`
+* A logged in user may delete a park to their parks list without causing a refresh/redirect.
+  * `DELETE /parksList/:parks_id`
 
 
 ## Reviews
-* A logged in user may create a review without causing a refresh/redirect.
-  * `POST /parks/park_id/reviews`
-* A logged in user may edit a review without causing a refresh/redirect.
-  * `PATCH /parks/park_id/reviews/:id`
 * A logged in user may delete a review without causing a refresh/redirect.
-  * `DELETE /parks/park_id/reviews/:id`
+  * `DELETE /reviews/:id`
