@@ -23,7 +23,7 @@
 - [] The user is redirected to their account page
 - [] If invalid data has been entered, the form re-renders with the entered data and displays the appropriate error messages
 ### Read
-* As a user, I want to navigate to the login page so that I can login to my account
+* As a user, I want to navigate to the log in page so that I can log in to my account
 ### Update
 ### Delete
 
