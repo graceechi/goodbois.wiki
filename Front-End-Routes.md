@@ -10,8 +10,10 @@
 
 ## `Home Splash Page`
 When a user is not logged in, this page displays the splash page with navigation to log in or sign up. When a user is logged in, this page displays user features.
-* `/`
-* `/demo`
+* `GET /`
+* `GET /demo`
+* `GET /signup`
+* `GET /login`
 
 ## `NavBar`
 A navbar is displayed across all pages of the app, and contains links to:
@@ -58,6 +60,3 @@ This page shows a user's profile/account page and their parks list. Logged in us
 * `GET /profile`
 * `POST /add`
 * `POST /remove`
-
-
-
