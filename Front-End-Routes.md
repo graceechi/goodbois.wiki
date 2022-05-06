@@ -5,18 +5,17 @@
     - Body (Main Content)
     - Footer
 
-
 ## Main Content (User-Facing) Routes
 
 ## `Home Splash Page`
 When a user is not logged in, this page displays the splash page with navigation to log in or sign up. When a user is logged in, this page displays user features.
-* `GET /`
 * `GET /demo`
 * `GET /signup`
 * `GET /login`
 
 ## `NavBar`
 A navbar is displayed across all pages of the app, and contains links to:
+* `GET /`
 * `GET /demo`
 * `GET /signup`
 * `GET /login`
@@ -24,39 +23,46 @@ A navbar is displayed across all pages of the app, and contains links to:
 
 ## `/users/login`
 * `GET /login`
-  - routes to login form
+  - get login form
 * `POST /login`
-  - routes from login form
-
-## `/users/logout`
-* `POST /logout`
+  - submit login form
 
 ## `/users/signup`
 * `GET /signup`
-  - routes to sign up form
+  - get sign up form
 * `POST /signup`
-  - routes from sign up form
+  - submit sign up form
 
 
-## `/parks` & `/parks/:id/reviews`
-This page displays a park's page that will include the description and reviews by the logged in user/creator. Each park's page will have an edit button if it belongs to the currently logged in user. Only logged in users can create reviews.
+## `/parks`
+This page displays a park's page that will include the description and reviews by the logged in user/creator. Each park's page will have an edit button if it belongs to the currently logged in user. Only logged in users can create reviews and add dog parks to their parks list.
+* `GET /parks`
+  - this page displays all parks on the website
 * `GET /parks/:id`
   - show a park and its description/reviews
-* `POST /parks/new`
-  - display a form to create a park
-* `POST /parks/:id/edit`
+* `PUT /parks/:id`
   - display a form to edit a park
 * `GET /reviews`
   - show the reviews of a park
 * `POST /reviews`
   - create a review for a park
-* `PATCH /reviews/:id`
+* `PUT /reviews/:id`
   - edit a review
 * `DELETE /reviews/:id`
   - delete a review
+* `POST /parksList/:parks_id`
+  - button to add dog park to user's parks list
+
+## `/parks`
+This page displays a form for creating a new park.
+
+Routes to page:
+* `GET /parks/new`
+
+Routes from page:
+* `POST /parks`
 
 ## `/profile`
-This page shows a user's profile/account page and their parks list. Logged in users can add and remove dog parks (buttons) from their parks list.
+This page shows a user's profile/account page and their parks list. Logged in users can click a button to remove a dog park from their parks list.
 * `GET /profile`
-* `POST /add`
-* `POST /remove`
+* `DELETE /parksList/:parks_id`
