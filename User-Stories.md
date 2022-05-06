@@ -17,6 +17,11 @@
 # Account login
 
 ### Create
+* As a user, I want to log in to my account so I can have full access to the Goodbois website
+#### Acceptance Criteria
+- [] If valid data has been entered in the form, the user is logged in and a session is created
+- [] The user is redirected to their account page
+- [] If invalid data has been entered, the form re-renders with the entered data and displays the appropriate error messages
 ### Read
 ### Update
 ### Delete
