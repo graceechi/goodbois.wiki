@@ -21,7 +21,7 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key |
 | parks_id | integer | not null, foreign key |
-| visited | boolean | not null |
+| visited | boolean | defaultValue: false |
 
 * `user_id` references `Users` table
 * `parks_id` references `Parks` table
