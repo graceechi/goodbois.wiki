@@ -7,7 +7,7 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| full_name | string | not null |
+| fullName | string | not null |
 | email | string | not null, unique |
 | password | string | not null |
 | created_at | date | not null |
