@@ -9,7 +9,7 @@
 | id | integer | not null, primary key |
 | fullName | string | not null |
 | email | string | not null, unique |
-| password | string | not null |
+| hashedPassword | string | not null |
 | created_at | date | not null |
 
 * index on `email, unique: true`
