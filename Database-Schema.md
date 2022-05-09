@@ -38,7 +38,7 @@
 | small_dog_area | boolean | defaultValue: false |
 | doggie_water_fountain | boolean | defaultValue: false |
 | fully_fenced | boolean | defaultValue: false |
-| park_size | boolean | defaultValue: false |
+| park_size | numeric | not null |
 | parking_lot | boolean | defaultValue: false |
 | waste_disposal | boolean | defaultValue: false |
 | agility_equipment | boolean | defaultValue: false |
