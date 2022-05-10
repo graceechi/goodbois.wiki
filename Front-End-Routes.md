@@ -10,7 +10,7 @@
 
 ## `Home Splash Page`
 When a user is not logged in, this page displays the splash page with navigation to log in or sign up. When a user is logged in, this page displays user features.
-* `GET /users/demo`
+* `GET /demo`
 * `GET /users/signup`
 * `GET /users/login`
 
