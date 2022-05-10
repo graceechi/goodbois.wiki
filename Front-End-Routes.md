@@ -10,17 +10,17 @@
 
 ## `Home Splash Page`
 When a user is not logged in, this page displays the splash page with navigation to log in or sign up. When a user is logged in, this page displays user features.
-* `GET /demo`
-* `GET /signup`
-* `GET /login`
+* `GET /users/demo`
+* `GET /users/signup`
+* `GET /users/login`
 
 ## `NavBar`
 A navbar is displayed across all pages of the app, and contains links to:
 * `GET /`
 * `GET /demo`
-* `GET /signup`
-* `GET /login`
-* `GET /logout`
+* `GET /users/signup`
+* `GET /users/login`
+* `GET /users/logout`
 
 ## `/users/login`
 * `GET /login`
